@@ -978,3 +978,6 @@
 .plan-caption { font: 22px/1.2 "Reenie Beanie", "Bradley Hand", cursive; text-transform: none; letter-spacing: normal; color: var(--color-sage-deep); }
 .playroom-blueprint .plan-word { position: absolute; transform: translateY(-4px); font: 25px/1 "Reenie Beanie", "Bradley Hand", cursive; color: var(--color-sage-deep); white-space: nowrap; pointer-events: none; }
 @media (max-width: 650px) { .playroom-blueprint .plan-word { font-size: 15px; } .plan-caption { font-size: 15px; } .playroom-blueprint .plan-word:nth-of-type(3) { transform: translateY(-12px); } }
+/* Keep the "shape → turn → try again" steps clear of the "lift the page" note. */
+.field-study .clay-working-study .clay-process { top: -2px; }
+.field-study .major-artifact--clay .clay-pen-note { top: -6%; }
