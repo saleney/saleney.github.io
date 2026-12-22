@@ -9,7 +9,8 @@ Live site: [saleney.github.io](https://saleney.github.io/)
 - `index.html` — the homepage and project directory.
 - `birds.js` — the editable list of meaningful Bird Visitors.
 - `bird-visitors.js` — the occasional bird and field-guide behavior.
-- `am-i-the-red-flag/`, `autobiography-through-love/`, and `ting-bu-dong/` — projects currently hosted from this repository.
+- `am-i-the-red-flag/` — a project hosted from this repository.
+- `autobiography-through-love/` and `ting-bu-dong/` — legacy copies. Their public pages are served from the dedicated `saleney/autobiography-through-love` and `saleney/ting-bu-dong` repositories.
 
 Several other destinations are standalone repositories and are linked from the homepage. Their locations are documented in `DEV_GUIDE.md`.
 

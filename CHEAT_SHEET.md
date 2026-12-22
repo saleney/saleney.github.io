@@ -52,11 +52,11 @@ In `saleney/saleney.github.io`:
 
 ### 听不懂
 
-In `saleney/saleney.github.io`:
+In `saleney/ting-bu-dong` (the `ting-bu-dong/` folder here is a legacy copy):
 
-- structure: `ting-bu-dong/index.html`
-- behavior/content: `ting-bu-dong/script.js`
-- styling: `ting-bu-dong/styles.css`
+- structure: `index.html`
+- behavior/content: `script.js`
+- styling: `styles.css`
 
 ## Useful prompt pattern
 

@@ -57,10 +57,10 @@ Preserve that distinction. Do not turn the front door into a generic portfolio t
 
 ### 听不懂
 
-- `ting-bu-dong/index.html` contains structure.
-- `ting-bu-dong/script.js` contains interactive behavior and much of the experience content.
-- `ting-bu-dong/styles.css` contains primary styling.
-- `ting-bu-dong/icon-overrides.css` contains targeted icon styling overrides.
+- Canonical repository: `saleney/ting-bu-dong`.
+- Public URL: `https://saleney.github.io/ting-bu-dong/`.
+- The `ting-bu-dong/` folder in this repository is a legacy copy from August 2026 and does not serve the public project URL.
+- Make public changes in the dedicated repository. There, `index.html` contains structure, `script.js` interactive behavior and most content, `styles.css` primary styling, and `icon-overrides.css` targeted overrides.
 - Preserve the playful Mandarin-survival-simulator framing and the autobiographical China-trip voice.
 - Chinese characters, pinyin, translations, and cultural/geographic details should be accurate.
 - Do not replace specific lived details with generic travel copy.
