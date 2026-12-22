@@ -942,3 +942,11 @@
     height: 64px;
   }
 }
+
+/* 2026-12 polish: bigger invisible tap areas. Nothing here changes how the page looks;
+   each ::after just widens the area a finger can hit to at least 44px. */
+.project-link { position: relative; }
+.project-link::after { content: ""; position: absolute; inset: -14px -10px; }
+.header-actions button { position: relative; }
+.header-actions button::after { content: ""; position: absolute; inset: -5px -2px; }
+.field-study .folio-index-toggle::after { content: ""; position: absolute; inset: -14px -4px 0; }
