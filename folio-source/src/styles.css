@@ -950,3 +950,31 @@
 .header-actions button { position: relative; }
 .header-actions button::after { content: ""; position: absolute; inset: -5px -2px; }
 .field-study .folio-index-toggle::after { content: ""; position: absolute; inset: -14px -4px 0; }
+
+/* Less template-like front door (Dec 2026): sentence-case labels in Spectral,
+   no tracked capitals, drawing-paper white with graphite ink. */
+:root {
+  --background: oklch(96.5% .004 95); --foreground: oklch(25% .006 70);
+  --card: oklch(98.5% .003 95); --card-foreground: oklch(25% .006 70);
+  --popover: oklch(98.5% .003 95); --popover-foreground: oklch(25% .006 70);
+  --muted: oklch(91% .006 90); --muted-foreground: oklch(44% .008 70);
+  --border: oklch(58% .01 70 / 45%); --input: oklch(58% .01 70 / 45%);
+  --paper-light: oklch(97.8% .003 95); --paper-deep: oklch(91.5% .008 85);
+  --ink-faint: oklch(40% .008 70 / 36%);
+}
+.playground-header { background: oklch(96.5% .004 95 / .94); }
+.header-note, .zone-heading > span, .specimen-label, .orb-edition, .aviary-coordinates,
+.index-drawer li span, .index-drawer li small, .index-heading span, .playground-shell button {
+  text-transform: none; letter-spacing: normal;
+}
+.header-note { font: italic 15px/1.3 var(--font-display); }
+.header-note .header-count { margin-left: 1.2em; font-style: italic; }
+.zone-heading > span { font: italic 17px/1.3 var(--font-display); color: var(--color-foreground); }
+.orb-edition { font: italic 15px var(--font-display); }
+.aviary-coordinates { font-family: var(--font-display); font-style: italic; }
+.index-drawer li span, .index-drawer li small, .index-heading span { font-size: 12px; }
+.field-study .folio-index-toggle, .playground-header button { text-transform: none; letter-spacing: normal; font: 15px var(--font-display); }
+.project-link { text-transform: none; font: 15px var(--font-display); }
+.plan-caption { font: 22px/1.2 "Reenie Beanie", "Bradley Hand", cursive; text-transform: none; letter-spacing: normal; color: var(--color-sage-deep); }
+.playroom-blueprint .plan-word { position: absolute; transform: translateY(-4px); font: 25px/1 "Reenie Beanie", "Bradley Hand", cursive; color: var(--color-sage-deep); white-space: nowrap; pointer-events: none; }
+@media (max-width: 650px) { .playroom-blueprint .plan-word { font-size: 15px; } .plan-caption { font-size: 15px; } .playroom-blueprint .plan-word:nth-of-type(3) { transform: translateY(-12px); } }

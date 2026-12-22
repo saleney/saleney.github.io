@@ -27,7 +27,7 @@ const projects: Project[] = [
   {
     id: "world",
     title: "Salene’s World",
-    label: "THE ATLAS",
+    label: "The Atlas",
     note: "A world for practicing love, wonder, and presence.",
     href: "https://saleney.github.io/salenes-world/",
     zone: 0,
@@ -35,7 +35,7 @@ const projects: Project[] = [
   {
     id: "clay",
     title: "Virtual Clay Atelier",
-    label: "THE STUDIO",
+    label: "The Studio",
     note: "A quiet, hands-on place to throw a small piece of virtual clay.",
     href: "https://salene-clay-studio.pages.dev/",
     zone: 1,
@@ -43,7 +43,7 @@ const projects: Project[] = [
   {
     id: "aviary",
     title: "The Aviary",
-    label: "THE FIELD",
+    label: "The Field",
     note: "A personal field journal of birds met along the way.",
     href: "https://saleney.github.io/my-aviary/",
     zone: 2,
@@ -51,7 +51,7 @@ const projects: Project[] = [
   {
     id: "autobiography",
     title: "An Autobiography Told Through Love",
-    label: "THE ARCHIVE · A",
+    label: "The Archive, A",
     note: "Things that delighted me, changed me, broke me, and brought me home.",
     href: "https://saleney.github.io/autobiography-through-love/",
     zone: 3,
@@ -59,7 +59,7 @@ const projects: Project[] = [
   {
     id: "ting",
     title: "听不懂",
-    label: "THE ARCHIVE · B",
+    label: "The Archive, B",
     note: "You booked the ticket. Now figure it out.",
     href: "https://saleney.github.io/ting-bu-dong/",
     zone: 3,
@@ -67,7 +67,7 @@ const projects: Project[] = [
   {
     id: "eightball",
     title: "Unhinged 8 Ball",
-    label: "ORACLE · 01",
+    label: "Oracle 1",
     note: "For questions that deserve an equally unhinged answer.",
     href: "https://saleney.github.io/unhinged-8-ball/",
     zone: 4,
@@ -75,7 +75,7 @@ const projects: Project[] = [
   {
     id: "halloween",
     title: "Unhinged 8 Ball · Halloween",
-    label: "ORACLE · HALLOWEEN",
+    label: "Oracle, Halloween",
     note: "The spirits have opinions. In my actual voice.",
     href: "https://unhinged-8-ball-halloween.pages.dev/",
     zone: 4,
@@ -83,7 +83,7 @@ const projects: Project[] = [
   {
     id: "badidea",
     title: "Bad Idea Generator",
-    label: "ORACLE · 02",
+    label: "Oracle 2",
     note: "Sometimes the worst idea is the beginning of something.",
     href: "https://saleney.github.io/bad-idea-generator/",
     zone: 4,
@@ -91,7 +91,7 @@ const projects: Project[] = [
   {
     id: "whatnow",
     title: "What Should We Do?",
-    label: "THE PLAYROOM · IDEAS",
+    label: "The Playroom, ideas",
     note: "Screen-free ideas for bored kids and tired grown-ups.",
     href: "https://saleney.github.io/what-now/",
     zone: 5,
@@ -99,7 +99,7 @@ const projects: Project[] = [
   {
     id: "adventure",
     title: "A Little Adventure",
-    label: "THE PLAYROOM · STORIES",
+    label: "The Playroom, stories",
     note: "A choose-your-own-way story for kids and their grown-ups.",
     href: "https://saleney.github.io/a-little-adventure/",
     zone: 5,
@@ -107,7 +107,7 @@ const projects: Project[] = [
   {
     id: "ex",
     title: "Should I Text My Ex?",
-    label: "ORACLE · 03",
+    label: "Oracle 3",
     note: "Ask the coin. It has opinions.",
     href: "https://saleney.github.io/should-i-text-my-ex/",
     zone: 4,
@@ -115,7 +115,7 @@ const projects: Project[] = [
   {
     id: "redflag",
     title: "Am I the Red Flag?",
-    label: "ORACLE · 04",
+    label: "Oracle 4",
     note: "Tell the story. Receive a completely objective-ish verdict.",
     href: "https://saleney.github.io/am-i-the-red-flag/",
     zone: 4,
@@ -123,7 +123,7 @@ const projects: Project[] = [
   {
     id: "preschool",
     title: "Preschool Emergency Brain",
-    label: "THE PLAYROOM · HELP",
+    label: "The Playroom, help",
     note: "For the moment your teacher brain goes blank.",
     href: "https://saleney.github.io/preschool-emergency-brain/",
     zone: 5,
@@ -131,7 +131,7 @@ const projects: Project[] = [
   {
     id: "school",
     title: "The Third Teacher",
-    label: "THE STUDIO · A GROWING WORLD",
+    label: "The Studio, a growing world",
     note: "A love letter to my classroom years. Wander, touch, make. Rooms are still being added.",
     href: "https://the-third-teacher.pages.dev/",
     zone: 1,
@@ -156,19 +156,12 @@ function ProjectLink({ project }: { project: Project }) {
   );
 }
 
-// Pen-stroke annotations: custom paths, no text element or handwriting font.
-const inkLetters: Record<string,string> = {
- '.':"M4 15l.3.2",
- c:"M11 7Q3 3 2 11T11 14", d:"M10 1L9 16M9 8Q1 3 2 12T9 13", m:"M1 7v9M1 10Q5 4 6 9v7M6 10Q11 3 12 9l1 7", s:"M11 7Q1 3 3 9l6 3Q12 17 1 15", w:"M1 6l2 10 5-8 2 8 4-10", y:"M1 6q0 13 9 3M11 6l-5 17-5 1", v:"M1 6l5 10 7-10", ',':"M4 16l-2 4", '+':"M6 5v10M1 10h10",
- a:"M9 8C2 3 0 13 4 15Q8 16 9 8L9 15l3-1", b:"M2 1l1 15M3 9Q11 3 11 11T3 15", e:"M2 10l9-1Q9 3 4 7T3 14q4 3 8-1", f:"M3 18L5 5Q6-1 11 2M1 8l9-1", g:"M10 7Q2 2 2 11T10 12M10 6l-1 14q-2 5-7 1", h:"M2 1L1 16M2 11Q8 3 9 9l1 7", i:"M4 7l-1 8 3-1M4 2l.2.3", k:"M2 1L1 16M10 6l-8 6 8 4", l:"M4 1Q0 12 3 16l4-2", n:"M2 7L1 16M2 11Q8 3 10 8l1 8", o:"M7 6C0 5-1 17 6 16S13 5 7 6", p:"M2 7L1 22M2 10Q10 3 11 10T2 15", r:"M2 7l-1 9M2 11Q7 4 11 7", t:"M5 2L3 13q0 5 6 1M0 7l10-1", u:"M2 6Q-1 19 7 15l3-9M10 7l-1 9 3-1"
-};
-function BlueprintInk({text}: {text:string}) {
- return <g transform="scale(.75)" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">{Array.from(text).map((letter,index)=>inkLetters[letter]&&<path key={index} d={inkLetters[letter]} transform={`translate(${index*13} ${index%3}) rotate(${index%2?2:-3})`} strokeWidth="1.1"/>)}</g>;
-}
+// Handwritten annotations, set in Reenie Beanie (loaded in release/index.html).
+const HAND = { fontFamily: "'Reenie Beanie', 'Bradley Hand', cursive", fill: "currentColor", stroke: "none", fontSizeAdjust: "none" } as const;
 function PenNote({lines,className="",arrow="curve"}: {lines:string[];className?:string;arrow?:"curve"|"bend"}) {
  const width=Math.max(...lines.map(line=>line.length))*13+12;
  return <svg className={`pen-note ${className}`} viewBox={`0 0 ${width} ${lines.length*28+20}`} role="img" aria-label={lines.map(line => line.replace(/[.!?]$/, "")).join(". ")}>
- {lines.map((line,row)=>Array.from(line).map((letter,index)=>inkLetters[letter]&&<path key={`${row}-${index}`} d={inkLetters[letter]} transform={`translate(${index*13+4} ${row*28+5+(index%3-1)*.7}) rotate(${index%2?2:-3})`} strokeWidth={index%3===0?1.3:1.1}/>))}
+ {lines.map((line,row)=><text key={row} x="4" y={row*28+23} style={{...HAND, fontSize: "33px"}} transform={`rotate(${row%2?0.6:-0.8} 4 ${row*28+20})`}>{line}</text>)}
  <path d={arrow === "bend" ? `M${width-65} ${lines.length*28+3}q20 16 45 3m-9-3 10 2-5 8` : `M${width-37} ${lines.length*28+2}q-14 12-30 9m6-6-7 6 9 2`} strokeWidth="1.1"/>
  </svg>;
 }
@@ -186,7 +179,7 @@ function ClayStudy() {
   return <span className="clay-working-study" aria-hidden="true">
     <svg viewBox="0 0 240 170" fill="none"><g className="construction-lines"><path d="M120 13 v137 M57 47 h126 M55 133 h134" strokeDasharray="2 5" /><ellipse cx="120" cy="137" rx="71" ry="18" /><path d="M43 55 v72 m-4 -67 4 -5 4 5 m-8 62 4 5 4 -5 M187 50 l20 -14" /></g><g className="clay-profile"><path d="M90 49 Q119 39 151 49 Q157 69 148 102 Q146 122 121 125 Q93 126 90 103 Q82 76 90 49 Z" /><ellipse cx="120" cy="49" rx="30" ry="7" /><path d="M91 84 q28 9 59 -1 M94 103 q25 8 52 0" /></g><path d="M187 34 q10 -9 25 -4 M181 135 q18 -5 25 3" /></svg>
     <span className="clay-swatches"><i /><i /><i /><small>glaze trials</small></span>
-    <span className="clay-process"><i>01 · shape</i><span>→</span><i>02 · turn</i><span>→</span><i>03 · try again</i></span>
+    <span className="clay-process"><i>shape</i><span>→</span><i>turn</i><span>→</span><i>try again</i></span>
   </span>;
 }
 
@@ -221,7 +214,7 @@ function MainArtifact({
       <defs><pattern id="school-plan-grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" stroke="currentColor" strokeWidth=".35" opacity=".2" /></pattern></defs>
       <rect x="8" y="8" width="284" height="166" fill="url(#school-plan-grid)" />
       <g stroke="currentColor" strokeWidth="1.1"><path d="M35 30H265V150H196M155 150H35V30 M35 95H135 M135 30V68 M135 100V150 M135 68A32 32 0 0 1 167 100 M135 100H195 M195 30V150 M35 22V158 M27 30H273 M55 45H115V82H55Z M210 48H231V72H210Z M238 48H259V72H238Z" /><circle cx="70" cy="117" r="12"/><circle cx="105" cy="117" r="12"/><path d="M212 105l30 30m0-30-30 30 M155 150v-32q40 0 41 32 M35 167H265" /></g>
-      <g fill="currentColor" fontFamily="'Recursive', ui-monospace, monospace" fontSize="5" letterSpacing="1"><text x="63" y="91">MATERIALS</text><text x="204" y="94">LIGHT / SHADOW</text><text x="160" y="177">WORKING PLAN · 001</text></g>
+      <g fill="currentColor" fontFamily="'Recursive', ui-monospace, monospace" fontSize="5" letterSpacing="1"><text x="63" y="91">MATERIALS</text><text x="204" y="94">LIGHT / SHADOW</text><text x="160" y="177">working plan no. 1</text></g>
     </svg>,
   };
   const prompts = {
@@ -270,10 +263,9 @@ function MainArtifact({
         aria-controls={mobile && project.zone !== 0 ? "field-mobile-reveal" : `reveal-${project.id}`}
       >
         <SketchFrame variant={project.zone} />{kind === "aviary" && <span className="guide-spine" aria-hidden="true" />}
-        <span className="artifact-number">{String(project.zone + 1).padStart(2, "0")}</span>
         {kind === "clay" ? <ClayStudy /> : kind !== "language" && <span className="artifact-icon">{icons[kind]}</span>}
         {kind !== "clay" && kind !== "school" && <span className="working-annotation"><PenNote lines={kind === "aviary" ? ["look a little closer"] : kind === "archive" ? ["collected", "still collecting"] : ["notes in the margins"]} /></span>}
-        {kind === "aviary" && <span className="aviary-coordinates" aria-label="Imagined field coordinates">37° 48′ N · 122° 16′ W</span>}
+        {kind === "aviary" && <span className="aviary-coordinates" aria-label="Imagined field coordinates">37°48′N  122°16′W</span>}
         <span className="artifact-title"><span className={kind === "archive" ? "sr-only" : undefined}>{project.title}</span>{kind === "archive" && <span className="book-cover-title" aria-hidden="true">An Autobiography<br />Told Through Love</span>}</span>
         <span className="sr-only">{prompts[kind]}</span>
         {kind === "clay" && <PenNote lines={["lift the page", "look beneath"]} className="clay-pen-note" />}
@@ -449,7 +441,7 @@ export function Playground() {
           <span>Salene’s</span>
           <strong>Playground</strong>
         </div>
-        <p className="header-note">A place for curious things · folio {activeZone + 1} of {folios.length}</p>
+        <p className="header-note">A place for curious things <span className="header-count">{activeZone + 1} of {folios.length}</span></p>
         <div className="header-actions">
           <Button variant="outline" onClick={() => setIndexOpen(true)}>
             <List aria-hidden="true" /> Projects
@@ -461,8 +453,8 @@ export function Playground() {
         <div className="tabletop">
           {folios.map((folio, zone) => (
             <section key={folio.name} className={cn("table-zone", folio.className, activeZone === zone && "is-active", mobile && activeZone === zone && fieldSelection && "has-field-reveal")} aria-labelledby={`zone-${zone}-title`} inert={activeZone !== zone}>
-              <div className="zone-heading"><span>{String(zone + 1).padStart(2, "0")} · {folio.name}</span>{zone === 0 ? <><h1 className="sr-only" id={`zone-${zone}-title`}>The Atlas</h1></> : <h2 id={`zone-${zone}-title`}>{folio.heading}</h2>}</div>
-              {zone === 5 && <div className="playroom-blueprint" aria-hidden="true"><svg viewBox="0 0 800 480" preserveAspectRatio="none" fill="none"><path className="room-wall" d="M42 39 Q240 34 406 40 L752 36 L755 433 L435 438 M351 438 L46 432 Z" /><path d="M351 437 v-80 Q430 357 435 438 M42 230 h130 m125 0 h456 M295 40 v110 m0 80 v203" /><path d="M62 62 h205 v18 H62 Z M62 86 h205 v18 H62 Z M63 110 h204 v18 H63 Z M478 63 h237 v17 H478 Z" /><path strokeDasharray="3 7" d="M80 183 q40 -24 75 0 M328 275 q125 70 205 22 M580 94 q60 7 74 57" /><path d="M19 40 v392 m-7 -387 7 -7 7 7 m-14 380 7 7 7 -7 M43 15 h710 m-702 -6 -8 6 8 6 m694 -12 8 6 -8 6" /><circle cx="559" cy="159" r="9" /><circle cx="657" cy="156" r="9" /><circle cx="611" cy="235" r="9" /><g transform="translate(83 278)"><BlueprintInk text="story corner" /></g><g transform="translate(350 68)"><BlueprintInk text="make + play" /></g><g transform="translate(330 298)"><BlueprintInk text="a little help here" /></g><path d="M462 317 Q476 311 482 298 M472 299 L483 297 L482 308" /><g transform="translate(366 448)"><BlueprintInk text="come on in" /></g></svg><span className="plan-caption">THE PLAYROOM · working plan / not to scale</span></div>}
+              <div className="zone-heading"><span>{folio.name}</span>{zone === 0 ? <><h1 className="sr-only" id={`zone-${zone}-title`}>The Atlas</h1></> : <h2 id={`zone-${zone}-title`}>{folio.heading}</h2>}</div>
+              {zone === 5 && <div className="playroom-blueprint" aria-hidden="true"><svg viewBox="0 0 800 480" preserveAspectRatio="none" fill="none"><path className="room-wall" d="M42 39 Q240 34 406 40 L752 36 L755 433 L435 438 M351 438 L46 432 Z" /><path d="M351 437 v-80 Q430 357 435 438 M42 230 h130 m125 0 h456 M295 40 v110 m0 80 v203" /><path d="M62 62 h205 v18 H62 Z M62 86 h205 v18 H62 Z M63 110 h204 v18 H63 Z M478 63 h237 v17 H478 Z" /><path strokeDasharray="3 7" d="M80 183 q40 -24 75 0 M328 275 q125 70 205 22 M580 94 q60 7 74 57" /><path d="M19 40 v392 m-7 -387 7 -7 7 7 m-14 380 7 7 7 -7 M43 15 h710 m-702 -6 -8 6 8 6 m694 -12 8 6 -8 6" /><circle cx="559" cy="159" r="9" /><circle cx="657" cy="156" r="9" /><circle cx="611" cy="235" r="9" /><path d="M462 317 Q476 311 482 298 M472 299 L483 297 L482 308" /></svg><span className="plan-word" style={{left: "10.38%", top: "57.92%"}}>story corner</span><span className="plan-word" style={{left: "43.75%", top: "14.17%"}}>make + play</span><span className="plan-word" style={{left: "41.25%", top: "62.08%"}}>a little help here</span><span className="plan-word" style={{left: "45.75%", top: "93.33%"}}>come on in</span><span className="plan-caption">the playroom, a working plan (not to scale)</span></div>}
               {folio.objects.map(([id, kind]) => {
                 const project = projects.find((item) => item.id === id)!;
                 const common = { project, open: hovered === id || opened.includes(id), revealed: hovered === id || opened.includes(id), onToggle: () => toggle(id), onExplore: () => explore(id), onLeave: () => leave(id), active: activeZone === zone, mobile };
@@ -518,7 +510,7 @@ export function Playground() {
         <input id="project-search" className="project-search" type="search" placeholder="Search projects…" value={projectSearch} onChange={(event) => setProjectSearch(event.target.value)} />
         <ol>
           {projects.filter((project) => project.title.toLocaleLowerCase().includes(projectSearch.trim().toLocaleLowerCase())).map((project) => <li key={project.id}>
-            <button onClick={() => findProject(project)}><strong>{project.title}</strong><span aria-hidden="true">↗</span></button>
+            <button onClick={() => findProject(project)}><strong>{project.title}</strong></button>
           </li>)}
         </ol>
         {!projects.some((project) => project.title.toLocaleLowerCase().includes(projectSearch.trim().toLocaleLowerCase())) && <p role="status">No projects found.</p>}
