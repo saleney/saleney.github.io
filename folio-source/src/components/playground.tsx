@@ -221,7 +221,7 @@ function MainArtifact({
       <defs><pattern id="school-plan-grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" stroke="currentColor" strokeWidth=".35" opacity=".2" /></pattern></defs>
       <rect x="8" y="8" width="284" height="166" fill="url(#school-plan-grid)" />
       <g stroke="currentColor" strokeWidth="1.1"><path d="M35 30H265V150H196M155 150H35V30 M35 95H135 M135 30V68 M135 100V150 M135 68A32 32 0 0 1 167 100 M135 100H195 M195 30V150 M35 22V158 M27 30H273 M55 45H115V82H55Z M210 48H231V72H210Z M238 48H259V72H238Z" /><circle cx="70" cy="117" r="12"/><circle cx="105" cy="117" r="12"/><path d="M212 105l30 30m0-30-30 30 M155 150v-32q40 0 41 32 M35 167H265" /></g>
-      <g fill="currentColor" fontFamily="monospace" fontSize="5" letterSpacing="1"><text x="63" y="91">MATERIALS</text><text x="204" y="94">LIGHT / SHADOW</text><text x="160" y="177">WORKING PLAN · 001</text></g>
+      <g fill="currentColor" fontFamily="'Recursive', ui-monospace, monospace" fontSize="5" letterSpacing="1"><text x="63" y="91">MATERIALS</text><text x="204" y="94">LIGHT / SHADOW</text><text x="160" y="177">WORKING PLAN · 001</text></g>
     </svg>,
   };
   const prompts = {

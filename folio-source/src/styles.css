@@ -19,8 +19,8 @@
  */
 
 @theme inline {
-  --font-display: "Newsreader", Georgia, serif;
-  --font-mono: "DM Mono", monospace;
+  --font-display: 'Spectral', Georgia, serif;
+  --font-mono: 'Recursive', ui-monospace, monospace;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -635,7 +635,7 @@
 
 /* Physical actions and a few human marks. */
 .field-study .zone-heading h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.field-study .pencil-note, .hand-note, .slot-caption { font-family: "Bradley Hand", "Segoe Print", cursive; font-style: normal; }
+.field-study .pencil-note, .hand-note, .slot-caption { font-family: "Reenie Beanie", "Bradley Hand", cursive; font-size-adjust:0.5; font-style: normal; }
 .field-study .zone-archive .pencil-note { display: none; }
 .field-study .major-artifact--archive .artifact-title { transform: rotate(-5deg); font-size: 28px; }
 .hand-note { position: relative; display: inline-block; }
@@ -720,7 +720,7 @@
 .field-study .sketch-retrace { opacity:.25; stroke-width:.65; }
 .field-study .artifact-face, .field-study .atlas-cover, .field-study .curiosity--slip .curiosity-object, .field-study .zone-playroom .curiosity-object { border:0; clip-path:none; border-radius:2% 1% 2% 1%; }
 .field-study .artifact-face { overflow:visible; }
-.field-study .working-annotation { position:absolute; right:6%; top:16%; max-width:130px; font:14px/1.3 "Bradley Hand","Segoe Print",cursive; color:var(--color-muted-foreground); transform:rotate(-4deg); }
+.field-study .working-annotation { position:absolute; right:6%; top:16%; max-width:130px; font:14px/1.3 "Reenie Beanie", "Bradley Hand", cursive; font-size-adjust:0.5; color:var(--color-muted-foreground); transform:rotate(-4deg); }
 .field-study .major-artifact--clay .artifact-face { justify-content:flex-end; padding-bottom:34px; }
 .field-study .major-artifact--clay.is-open .artifact-face { transform:translateY(-60px) rotate(2deg); }
 .clay-working-study { position:absolute; top:12%; left:12%; width:76%; height:58%; }
@@ -732,7 +732,7 @@
 .clay-swatches i { width:16px; height:20px; background:#d7b99f; border-radius:12% 7% 15% 5%; }
 .clay-swatches i:nth-child(2) { background:#b8795e; transform:rotate(8deg); }
 .clay-swatches i:nth-child(3) { background:#a7b09c; transform:rotate(-5deg); }
-.clay-swatches small { font:11px "Bradley Hand","Segoe Print",cursive; }
+.clay-swatches small { font:11px "Reenie Beanie", "Bradley Hand", cursive; font-size-adjust:0.5; }
 .clay-process { display:flex; justify-content:center; gap:7px; font:8px var(--font-mono); opacity:.55; }
 .clay-process i { font-style:normal; border-bottom:1px solid transparent; transition:border-color .5s; }
 .is-open .clay-process i:last-child { border-color:var(--color-terracotta); }
@@ -776,7 +776,7 @@
 .playroom-blueprint { position:absolute; left:17vw; top:16vh; width:66vw; height:64vh; pointer-events:none; color:var(--color-sage-deep); }
 .playroom-blueprint > svg { width:100%; height:100%; stroke:currentColor; stroke-width:1; opacity:.5; overflow:visible; }
 .playroom-blueprint .room-wall { stroke-width:1.7; }
-.playroom-blueprint text { stroke:none; fill:currentColor; font:15px "Bradley Hand","Segoe Print",cursive; }
+.playroom-blueprint text { stroke:none; fill:currentColor; font:15px "Reenie Beanie", "Bradley Hand", cursive; font-size-adjust:0.5; }
 .plan-caption { position:absolute; bottom:-14px; left:5%; font:8px var(--font-mono); opacity:.65; }
 .field-study .zone-playroom .curiosity-object { background:color-mix(in oklab,var(--color-paper-light) 75%,transparent); box-shadow:none; }
 .field-study .zone-playroom .curiosity--tin .playroom-plan { display:none; }
