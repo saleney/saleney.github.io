@@ -243,7 +243,7 @@ function MainArtifact({
         </button>
         <div className="atlas-margin-note"><PenNote lines={["the map is not the territory", "but it is a good place to start"]} /></div>
         <div className="artifact-reveal atlas-inside" id={`reveal-${project.id}`} aria-hidden={!open || !active} inert={!open || !active}>
-          <p className="specimen-label">THE ATLAS</p>
+          <p className="specimen-label">The Atlas</p>
           <h2>{project.title}</h2>
           <p>{project.note}</p>
           <ProjectLink project={project} />
