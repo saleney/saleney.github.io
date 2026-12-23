@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { turnTo, type Turn } from "@/lib/motion-tokens";
 import {
   ArrowLeft,
   ArrowRight,
@@ -353,6 +354,7 @@ function Curiosity({
 
 export function Playground() {
   const scroller = useRef<HTMLDivElement>(null);
+  const turning = useRef<Turn | null>(null);
   const [activeZone, setActiveZone] = useState(0);
   const [opened, setOpened] = useState<string[]>([]);
   const [hovered, setHovered] = useState<string | null>(null);
@@ -398,8 +400,11 @@ export function Playground() {
       el.scrollTo({ left: zone * width, behavior: "instant" });
     });
     resize.observe(el);
+    const letGo = () => { if (turning.current) { turning.current.stop(); turning.current = null; el.style.scrollSnapType = ""; } };
     el.addEventListener("scroll", onScroll, { passive: true });
-    return () => { resize.disconnect(); el.removeEventListener("scroll", onScroll); };
+    el.addEventListener("wheel", letGo, { passive: true });
+    el.addEventListener("touchstart", letGo, { passive: true });
+    return () => { resize.disconnect(); el.removeEventListener("scroll", onScroll); el.removeEventListener("wheel", letGo); el.removeEventListener("touchstart", letGo); };
   }, []);
 
   useEffect(() => {
@@ -411,7 +416,16 @@ export function Playground() {
   const goToZone = (zone: number) => {
     const el = scroller.current;
     if (!el) return;
-    el.scrollTo({ left: zone * el.clientWidth, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    const target = zone * el.clientWidth;
+    turning.current?.stop();
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.scrollTo({ left: target, behavior: "auto" });
+    } else {
+      // Turn to the folio with a spring; snapping waits until the page has settled.
+      el.style.scrollSnapType = "none";
+      const turn = turnTo(el.scrollLeft, target, (left) => { el.scrollLeft = left; }, () => { if (turning.current === turn) { turning.current = null; el.style.scrollSnapType = ""; } });
+      turning.current = turn;
+    }
     setIndexOpen(false);
     setFolioIndexOpen(false);
   };

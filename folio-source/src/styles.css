@@ -990,38 +990,42 @@
   --ease-turn: cubic-bezier(.45, .05, .25, 1); /* for spins and pulls */
 }
 
-/* Covers, faces and objects */
-.artifact-face { transition: transform .8s var(--ease-soft); }
-.curiosity-object { transition: transform .65s var(--ease-soft); }
+/* Springs from the Motion library (src/lib/motion-tokens.ts) drive these.
+   Before the script runs, the gentle curve above stands in. */
+
+/* Covers, faces and objects: turned like paper */
+.artifact-face { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); }
+.curiosity-object { transition: transform var(--m-lift-t, .65s) var(--m-lift-e, var(--ease-soft)); }
 .field-study .zone-field .major-artifact--aviary .artifact-face,
-.field-study .zone-field .curiosity-object { transition: transform .85s var(--ease-soft), box-shadow .85s var(--ease-soft); }
-.field-study .major-artifact--aviary .artifact-face { transition: transform 1s var(--ease-soft); }
-.field-study .major-artifact--clay .artifact-face { transition: transform 1s var(--ease-soft), background 1s var(--ease-soft); }
-.field-study .major-artifact--language .artifact-face { transition: transform .9s var(--ease-soft); }
-.field-study .major-artifact--school .artifact-face { transition: transform 1s var(--ease-soft); }
-.field-study .major-artifact--school.is-open .school-wanderer { transition: transform 1.2s var(--ease-soft); }
-.field-study .curiosity--orb .curiosity-object { transition: transform 1.2s var(--ease-soft); }
-.field-study .curiosity--flag .curiosity-object { transition: transform .9s var(--ease-soft), clip-path .9s var(--ease-soft); }
-.flag-cloth { transition: transform .9s var(--ease-soft); }
-.clay-profile { transition: transform 1.2s var(--ease-soft); }
-.atlas-cover { transition: height .9s var(--ease-soft), transform .9s var(--ease-soft); }
+.field-study .zone-field .curiosity-object { transition: transform var(--m-lift-t, .65s) var(--m-lift-e, var(--ease-soft)), box-shadow var(--m-lift-t, .65s) var(--m-lift-e, var(--ease-soft)); }
+.field-study .major-artifact--clay .artifact-face { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)), background var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.field-study .major-artifact--language .artifact-face,
+.field-study .major-artifact--school .artifact-face { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); }
+.field-study .major-artifact--school.is-open .school-wanderer { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); transition-delay: .12s; }
+.field-study .curiosity--orb .curiosity-object { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); }
+.field-study .curiosity--flag .curiosity-object { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)), clip-path var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); }
+.flag-cloth { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); }
+.clay-profile { transition: transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); }
+.atlas-cover { transition: height var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)), transform var(--m-paper-t, .8s) var(--m-paper-e, var(--ease-soft)); }
 
-/* Notes, captions and drawers fade in instead of blinking */
-.artifact-reveal { transition: opacity .5s var(--ease-soft), transform .7s var(--ease-soft); }
-.curiosity-note { transition: all .5s var(--ease-soft); }
-.atlas-caption { transition: opacity .5s var(--ease-soft); }
-.field-log { transition: all .45s var(--ease-soft); }
-.index-drawer { transition: transform .6s var(--ease-soft); }
-.field-study .toggle-folio-index { transition: transform .5s var(--ease-soft); }
-.map-dots button { transition: width .4s var(--ease-soft), background .4s var(--ease-soft); }
-.clay-process i { transition: border-color .6s var(--ease-soft); }
+/* Notes, captions and drawers arrive and stay */
+.artifact-reveal { transition: opacity var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)), transform var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.curiosity-note { transition: all var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.atlas-caption { transition: opacity var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.field-log { transition: all var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.index-drawer { transition: transform var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.field-study .toggle-folio-index { transition: transform var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.map-dots button { transition: width var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)), background var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
+.clay-process i { transition: border-color var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)); }
 
-/* Little animations: no pop, no overshoot, one turn instead of two */
-.stamp-row span.found { animation: stamp-soft .6s var(--ease-soft) both; }
+/* Little moments: the stamp is pressed, the coin lands, the reels drop in turn */
+.stamp-row span.found { animation: stamp-soft var(--m-settle-t, .5s) var(--m-settle-e, var(--ease-soft)) both; }
 @keyframes stamp-soft { 0% { opacity: 0; transform: scale(1.04) rotate(-5deg); } 100% { opacity: 1; transform: scale(1) rotate(-3deg); } }
-.curiosity--coin.is-open .curiosity-object { animation: coin-soft 1.2s var(--ease-turn); }
+.curiosity--coin.is-open .curiosity-object { animation: coin-soft var(--m-coin-t, 1.2s) var(--m-coin-e, var(--ease-turn)); }
 @keyframes coin-soft { 0% { transform: rotateY(0) rotate(-8deg); } 100% { transform: rotateY(360deg) rotate(8deg); } }
-.curiosity--slip.is-open .slot-reels i { animation: reel-soft .9s var(--ease-soft) both; }
+.curiosity--slip.is-open .slot-reels i { animation: reel-soft var(--m-reel-t, .9s) var(--m-reel-e, var(--ease-soft)) both; }
+.curiosity--slip.is-open .slot-reels i:nth-child(2) { animation-delay: 70ms; }
+.curiosity--slip.is-open .slot-reels i:nth-child(3) { animation-delay: 140ms; }
 @keyframes reel-soft { 0% { transform: translateY(-30px); opacity: .2; } 100% { transform: translateY(0); opacity: 1; } }
 .curiosity--slip.is-open .slot-lever { animation: lever-pull .8s var(--ease-turn); }
 .major-artifact--aviary.is-open .artifact-icon { animation-duration: .9s; animation-timing-function: ease-in-out; }
