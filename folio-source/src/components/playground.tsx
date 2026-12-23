@@ -75,7 +75,7 @@ const projects: Project[] = [
   },
   {
     id: "halloween",
-    title: "Unhinged 8 Ball · Halloween",
+    title: "Unhinged 8 Ball, Halloween edition",
     label: "Oracle, Halloween",
     note: "The spirits have opinions. In my actual voice.",
     href: "https://unhinged-8-ball-halloween.pages.dev/",
