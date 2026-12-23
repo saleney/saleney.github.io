@@ -1035,3 +1035,98 @@
   .field-study .major-artifact--school .artifact-face,
   .field-study .major-artifact--school.is-open .school-wanderer { transition: none; }
 }
+
+/* Type scale for the front door (Salene approved, 22 Dec 2026).
+   Three roles, each with one size:
+   - reading: Spectral 16px/1.5 for what a project is (15px on small cards)
+   - label:   Recursive 12px for small tags, steps and coordinates (never below 12)
+   - hand:    Reenie Beanie, at least 20px, because it reads small
+   Headings and titles keep their sizes. */
+
+/* Reading: project descriptions inside opened cards */
+:root body .artifact-reveal p:not(.specimen-label),
+:root body .atlas-inside p:not(.specimen-label),
+:root body .field-mobile-reveal p:not(.specimen-label) {
+  font-family: var(--font-display, "Spectral"), Georgia, serif !important;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+}
+
+/* Reading, smaller cards: notes under the oracles and playroom objects */
+:root body .curiosity-note p:not(.specimen-label):not(.curiosity-result) {
+  font-family: var(--font-display, "Spectral"), Georgia, serif !important;
+  font-size: 15px !important;
+  line-height: 1.45 !important;
+}
+:root body .zone-playroom .curiosity-note .curiosity-result {
+  font-family: var(--font-display, "Spectral"), Georgia, serif !important;
+  font-style: italic;
+  font-size: 15px !important;
+  line-height: 1.45 !important;
+}
+/* Oracle answers keep their capitals and the typewriter voice, a little larger */
+:root body .zone-oracles .curiosity-note .curiosity-result {
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+
+/* Labels: one size */
+:root body .specimen-label,
+:root body .aviary-coordinates,
+:root body .return-stamp,
+:root body .clay-process,
+:root body .clay-process i {
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+}
+
+/* Small names on objects */
+:root body .orb-edition,
+:root body .desk-project-name { font-size: 15px !important; }
+
+/* Handwriting that was too small to read */
+:root body .clay-swatches small,
+:root body .slot-caption { font-size: 20px !important; }
+
+/* Cards that open inside a folded cover are narrow: reading text steps down
+   to 15px there, and the archive card loses its very deep side padding. */
+:root body .major-artifact--archive .artifact-reveal p:not(.specimen-label),
+:root body .major-artifact--language .artifact-reveal p:not(.specimen-label),
+:root body .major-artifact--school .artifact-reveal p:not(.specimen-label),
+:root body .major-artifact--clay .artifact-reveal p:not(.specimen-label) {
+  font-size: 15px !important;
+  line-height: 1.45 !important;
+}
+:root body .field-study .major-artifact--archive .artifact-reveal { padding: 22px 20px !important; }
+:root body .field-study .major-artifact--archive .artifact-reveal h3 { font-size: 22px !important; line-height: 1.15 !important; }
+/* On narrower laptops the four cards that open inside a cover were too small
+   for their words, so the words ran past the edges. There, the card grows
+   down to fit its words instead, and the titles step down a little. */
+@media (min-width: 701px) and (max-width: 1279px) {
+  :root body .field-study .major-artifact--clay .artifact-reveal,
+  :root body .field-study .major-artifact--school .artifact-reveal,
+  :root body .field-study .major-artifact--archive .artifact-reveal,
+  :root body .field-study .major-artifact--language .artifact-reveal {
+    bottom: auto !important;
+    height: auto !important;
+    min-height: 88%;
+    overflow: visible !important;
+    padding-bottom: 20px !important;
+  }
+  :root body .field-study .major-artifact--school .artifact-reveal h3,
+  :root body .field-study .major-artifact--archive .artifact-reveal h3,
+  :root body .field-study .major-artifact--language .artifact-reveal h3 { font-size: clamp(19px, 2.2vw, 24px) !important; line-height: 1.15 !important; }
+  :root body .field-study .major-artifact--archive .artifact-reveal,
+  :root body .field-study .major-artifact--language .artifact-reveal { padding-left: 16px !important; padding-right: 16px !important; }
+}
+
+/* The book cover's title filled the cover edge to edge on narrower laptops,
+   touching the pen notes. It now scales with the screen and keeps a margin. */
+@media (min-width: 701px) {
+  :root body .field-study .zone-archive .major-artifact--archive .artifact-title {
+    font-size: clamp(16px, 1.55vw, 24px) !important;
+    line-height: 1.12 !important;
+    padding-inline: 12%;
+  }
+}

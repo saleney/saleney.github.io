@@ -24,8 +24,9 @@ export function turnTo(from: number, to: number, onUpdate: (v: number) => void, 
   let frame = 0;
   const step = (now: number) => {
     const { value, done } = solver.next(now - start);
+    // Finish once it is within half a pixel; the rest of a spring's tail can't be seen.
+    if (done || Math.abs((value as number) - to) < 0.5) { onUpdate(to); onDone(); return; }
     onUpdate(value as number);
-    if (done) { onDone(); return; }
     frame = requestAnimationFrame(step);
   };
   frame = requestAnimationFrame(step);
