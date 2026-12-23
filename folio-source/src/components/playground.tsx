@@ -29,7 +29,7 @@ const projects: Project[] = [
     id: "world",
     title: "Salene’s World",
     label: "The Doorway",
-    note: "A world for practicing love, wonder, and presence.",
+    note: "little rooms for big feelings",
     href: "https://saleney.github.io/salenes-world/",
     zone: 0,
   },
@@ -37,7 +37,7 @@ const projects: Project[] = [
     id: "clay",
     title: "Virtual Clay Atelier",
     label: "The Workbench",
-    note: "A quiet, hands-on place to throw a small piece of virtual clay.",
+    note: "clay, without the cleanup",
     href: "https://salene-clay-studio.pages.dev/",
     zone: 1,
   },
@@ -45,7 +45,7 @@ const projects: Project[] = [
     id: "aviary",
     title: "The Aviary",
     label: "The Window",
-    note: "A personal field journal of birds met along the way.",
+    note: "every bird i've met",
     href: "https://saleney.github.io/my-aviary/",
     zone: 2,
   },
@@ -53,7 +53,7 @@ const projects: Project[] = [
     id: "autobiography",
     title: "An Autobiography Told Through Love",
     label: "The Keepsake Drawer, A",
-    note: "Things that delighted me, changed me, broke me, and brought me home.",
+    note: "a museum of things i love",
     href: "https://saleney.github.io/autobiography-through-love/",
     zone: 3,
   },
@@ -69,7 +69,7 @@ const projects: Project[] = [
     id: "eightball",
     title: "Unhinged 8 Ball",
     label: "Oracle 1",
-    note: "For questions that deserve an equally unhinged answer.",
+    note: "ask it the things you shouldn't",
     href: "https://saleney.github.io/unhinged-8-ball/",
     zone: 4,
   },
@@ -85,7 +85,7 @@ const projects: Project[] = [
     id: "badidea",
     title: "Bad Idea Generator",
     label: "Oracle 2",
-    note: "Sometimes the worst idea is the beginning of something.",
+    note: "terrible ideas, on demand",
     href: "https://saleney.github.io/bad-idea-generator/",
     zone: 4,
   },
@@ -133,19 +133,19 @@ const projects: Project[] = [
     id: "school",
     title: "The Third Teacher",
     label: "The Workbench, a growing world",
-    note: "A love letter to my classroom years. Wander, touch, make. Rooms are still being added.",
+    note: "a classroom from my teaching years, rebuilt to wander through. still adding rooms.",
     href: "https://the-third-teacher.pages.dev/",
     zone: 1,
   },
 ];
 
 const folios = [
-  { name: "The Doorway", className: "zone-atlas", heading: "Begin anywhere.", objects: [["world", "atlas"]] },
-  { name: "The Workbench", className: "zone-workshop", heading: "Things shaped by hand.", objects: [["clay", "clay"], ["school", "school"]] },
-  { name: "The Window", className: "zone-field", heading: "Things noticed outside.", objects: [["aviary", "aviary"]] },
-  { name: "The Keepsake Drawer", className: "zone-archive", heading: "Things kept close.", objects: [["autobiography", "archive"], ["ting", "language"]] },
+  { name: "The Doorway", className: "zone-atlas", heading: "the door's open", objects: [["world", "atlas"]] },
+  { name: "The Workbench", className: "zone-workshop", heading: "clay + the classroom", objects: [["clay", "clay"], ["school", "school"]] },
+  { name: "The Window", className: "zone-field", heading: "birds!", objects: [["aviary", "aviary"]] },
+  { name: "The Keepsake Drawer", className: "zone-archive", heading: "the personal stuff", objects: [["autobiography", "archive"], ["ting", "language"]] },
   { name: "The Game Table", className: "zone-oracles", heading: "Ask. Pull. Flip.", objects: [["eightball", "orb"], ["halloween", "orb"], ["badidea", "slip"], ["ex", "coin"], ["redflag", "flag"]] },
-  { name: "The Playroom", className: "zone-playroom", heading: "Little people, big possibilities.", objects: [["adventure", "storybook"], ["whatnow", "tin"], ["preschool", "drawer"]] },
+  { name: "The Playroom", className: "zone-playroom", heading: "for kids and the grown-ups with them", objects: [["adventure", "storybook"], ["whatnow", "tin"], ["preschool", "drawer"]] },
 ] as const;
 const zoneNames = folios.map((folio) => folio.name);
 
@@ -455,7 +455,7 @@ export function Playground() {
           <span>Salene’s</span>
           <strong>Playground</strong>
         </div>
-        <p className="header-note">A place for curious things <span className="header-count">{activeZone + 1} of {folios.length}</span></p>
+        <p className="header-note">little things i've been making <span className="header-count">{activeZone + 1} of {folios.length}</span></p>
         <div className="header-actions">
           <Button variant="outline" onClick={() => setIndexOpen(true)}>
             <List aria-hidden="true" /> Projects
