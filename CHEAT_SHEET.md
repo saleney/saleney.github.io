@@ -52,7 +52,7 @@ In `saleney/saleney.github.io`:
 
 ### 听不懂
 
-In `saleney/ting-bu-dong` (the `ting-bu-dong/` folder here is a legacy copy):
+In `saleney/ting-bu-dong`:
 
 - structure: `index.html`
 - behavior/content: `script.js`

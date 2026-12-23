@@ -113,7 +113,7 @@ Master guide: `DEV_GUIDE.md`
 - Repository: `saleney/ting-bu-dong`
 - Public: `https://saleney.github.io/ting-bu-dong/`
 - Canonical files: root `index.html`, `script.js`, `styles.css`, and `icon-overrides.css` in the dedicated repository.
-- Important: the `ting-bu-dong/` folder in this hub repository is a legacy copy from August 2026. GitHub Pages routes the public path to the dedicated project repository, so edits to the hub copy do not change the live page.
+- The old `ting-bu-dong/` copy in this hub repository was removed on 23 Dec 2026. Edit `saleney/ting-bu-dong` instead.
 
 ### Salene's World
 

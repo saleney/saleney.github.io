@@ -59,7 +59,7 @@ Preserve that distinction. Do not turn the front door into a generic portfolio t
 
 - Canonical repository: `saleney/ting-bu-dong`.
 - Public URL: `https://saleney.github.io/ting-bu-dong/`.
-- The `ting-bu-dong/` folder in this repository is a legacy copy from August 2026 and does not serve the public project URL.
+- This repository no longer keeps a `ting-bu-dong/` copy (removed 23 Dec 2026); edit `saleney/ting-bu-dong`.
 - Make public changes in the dedicated repository. There, `index.html` contains structure, `script.js` interactive behavior and most content, `styles.css` primary styling, and `icon-overrides.css` targeted overrides.
 - Preserve the playful Mandarin-survival-simulator framing and the autobiographical China-trip voice.
 - Chinese characters, pinyin, translations, and cultural/geographic details should be accurate.
