@@ -77,7 +77,7 @@ Master guide: `DEV_GUIDE.md`
 
 - Public: `https://saleney.github.io/`
 - Deployed entry: `index.html`; generated assets: `folio-assets/`; editable React/CSS source: `folio-source/`
-- Six folios: The Atlas, The Studio, The Field, The Archive, Games & Oracles, The Playroom. Fourteen project destinations remain centralized.
+- Six folios: The Doorway, The Workbench, The Window, The Keepsake Drawer, The Game Table, The Playroom (renamed 22 Dec 2026 so "atlas" belongs only to the Personal Atlas). Fourteen project destinations remain centralized.
 - Rebuild instructions: `folio-source/README.md`.
 - Role: hub/index for the whole collection.
 

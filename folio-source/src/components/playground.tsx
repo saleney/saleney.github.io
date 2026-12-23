@@ -27,7 +27,7 @@ const projects: Project[] = [
   {
     id: "world",
     title: "Salene’s World",
-    label: "The Atlas",
+    label: "The Doorway",
     note: "A world for practicing love, wonder, and presence.",
     href: "https://saleney.github.io/salenes-world/",
     zone: 0,
@@ -35,7 +35,7 @@ const projects: Project[] = [
   {
     id: "clay",
     title: "Virtual Clay Atelier",
-    label: "The Studio",
+    label: "The Workbench",
     note: "A quiet, hands-on place to throw a small piece of virtual clay.",
     href: "https://salene-clay-studio.pages.dev/",
     zone: 1,
@@ -43,7 +43,7 @@ const projects: Project[] = [
   {
     id: "aviary",
     title: "The Aviary",
-    label: "The Field",
+    label: "The Window",
     note: "A personal field journal of birds met along the way.",
     href: "https://saleney.github.io/my-aviary/",
     zone: 2,
@@ -51,7 +51,7 @@ const projects: Project[] = [
   {
     id: "autobiography",
     title: "An Autobiography Told Through Love",
-    label: "The Archive, A",
+    label: "The Keepsake Drawer, A",
     note: "Things that delighted me, changed me, broke me, and brought me home.",
     href: "https://saleney.github.io/autobiography-through-love/",
     zone: 3,
@@ -59,7 +59,7 @@ const projects: Project[] = [
   {
     id: "ting",
     title: "听不懂",
-    label: "The Archive, B",
+    label: "The Keepsake Drawer, B",
     note: "You booked the ticket. Now figure it out.",
     href: "https://saleney.github.io/ting-bu-dong/",
     zone: 3,
@@ -131,7 +131,7 @@ const projects: Project[] = [
   {
     id: "school",
     title: "The Third Teacher",
-    label: "The Studio, a growing world",
+    label: "The Workbench, a growing world",
     note: "A love letter to my classroom years. Wander, touch, make. Rooms are still being added.",
     href: "https://the-third-teacher.pages.dev/",
     zone: 1,
@@ -139,11 +139,11 @@ const projects: Project[] = [
 ];
 
 const folios = [
-  { name: "The Atlas", className: "zone-atlas", heading: "Begin anywhere.", objects: [["world", "atlas"]] },
-  { name: "The Studio", className: "zone-workshop", heading: "Things shaped by hand.", objects: [["clay", "clay"], ["school", "school"]] },
-  { name: "The Field", className: "zone-field", heading: "Things noticed outside.", objects: [["aviary", "aviary"]] },
-  { name: "The Archive", className: "zone-archive", heading: "Things kept close.", objects: [["autobiography", "archive"], ["ting", "language"]] },
-  { name: "Games & Oracles", className: "zone-oracles", heading: "Ask. Pull. Flip.", objects: [["eightball", "orb"], ["halloween", "orb"], ["badidea", "slip"], ["ex", "coin"], ["redflag", "flag"]] },
+  { name: "The Doorway", className: "zone-atlas", heading: "Begin anywhere.", objects: [["world", "atlas"]] },
+  { name: "The Workbench", className: "zone-workshop", heading: "Things shaped by hand.", objects: [["clay", "clay"], ["school", "school"]] },
+  { name: "The Window", className: "zone-field", heading: "Things noticed outside.", objects: [["aviary", "aviary"]] },
+  { name: "The Keepsake Drawer", className: "zone-archive", heading: "Things kept close.", objects: [["autobiography", "archive"], ["ting", "language"]] },
+  { name: "The Game Table", className: "zone-oracles", heading: "Ask. Pull. Flip.", objects: [["eightball", "orb"], ["halloween", "orb"], ["badidea", "slip"], ["ex", "coin"], ["redflag", "flag"]] },
   { name: "The Playroom", className: "zone-playroom", heading: "Little people, big possibilities.", objects: [["adventure", "storybook"], ["whatnow", "tin"], ["preschool", "drawer"]] },
 ] as const;
 const zoneNames = folios.map((folio) => folio.name);
@@ -243,7 +243,7 @@ function MainArtifact({
         </button>
         <div className="atlas-margin-note"><PenNote lines={["the map is not the territory", "but it is a good place to start"]} /></div>
         <div className="artifact-reveal atlas-inside" id={`reveal-${project.id}`} aria-hidden={!open || !active} inert={!open || !active}>
-          <p className="specimen-label">The Atlas</p>
+          <p className="specimen-label">The Doorway</p>
           <h2>{project.title}</h2>
           <p>{project.note}</p>
           <ProjectLink project={project} />
@@ -453,7 +453,7 @@ export function Playground() {
         <div className="tabletop">
           {folios.map((folio, zone) => (
             <section key={folio.name} className={cn("table-zone", folio.className, activeZone === zone && "is-active", mobile && activeZone === zone && fieldSelection && "has-field-reveal")} aria-labelledby={`zone-${zone}-title`} inert={activeZone !== zone}>
-              <div className="zone-heading"><span>{folio.name}</span>{zone === 0 ? <><h1 className="sr-only" id={`zone-${zone}-title`}>The Atlas</h1></> : <h2 id={`zone-${zone}-title`}>{folio.heading}</h2>}</div>
+              <div className="zone-heading"><span>{folio.name}</span>{zone === 0 ? <><h1 className="sr-only" id={`zone-${zone}-title`}>The Doorway</h1></> : <h2 id={`zone-${zone}-title`}>{folio.heading}</h2>}</div>
               {zone === 5 && <div className="playroom-blueprint" aria-hidden="true"><svg viewBox="0 0 800 480" preserveAspectRatio="none" fill="none"><path className="room-wall" d="M42 39 Q240 34 406 40 L752 36 L755 433 L435 438 M351 438 L46 432 Z" /><path d="M351 437 v-80 Q430 357 435 438 M42 230 h130 m125 0 h456 M295 40 v110 m0 80 v203" /><path d="M62 62 h205 v18 H62 Z M62 86 h205 v18 H62 Z M63 110 h204 v18 H63 Z M478 63 h237 v17 H478 Z" /><path strokeDasharray="3 7" d="M80 183 q40 -24 75 0 M328 275 q125 70 205 22 M580 94 q60 7 74 57" /><path d="M19 40 v392 m-7 -387 7 -7 7 7 m-14 380 7 7 7 -7 M43 15 h710 m-702 -6 -8 6 8 6 m694 -12 8 6 -8 6" /><circle cx="559" cy="159" r="9" /><circle cx="657" cy="156" r="9" /><circle cx="611" cy="235" r="9" /><path d="M462 317 Q476 311 482 298 M472 299 L483 297 L482 308" /></svg><span className="plan-word" style={{left: "10.38%", top: "57.92%"}}>story corner</span><span className="plan-word" style={{left: "43.75%", top: "14.17%"}}>make + play</span><span className="plan-word" style={{left: "41.25%", top: "62.08%"}}>a little help here</span><span className="plan-word" style={{left: "45.75%", top: "93.33%"}}>come on in</span><span className="plan-caption">the playroom, a working plan (not to scale)</span></div>}
               {folio.objects.map(([id, kind]) => {
                 const project = projects.find((item) => item.id === id)!;
